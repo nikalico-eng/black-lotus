@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BL@CK:LOTUS — Press Kit / EPK</title>
+  <meta name="description" content="Electronic Press Kit BL@CK:LOTUS — био, фото, технический райдер, ссылки и контакты для промоутеров и медиа.">
+  <meta property="og:title" content="BL@CK:LOTUS — Press Kit">
+  <meta property="og:image" content="assets/og-image.jpg">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@300;500;700;900&family=Manrope:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    .pk-hero { padding: 140px 0 60px; text-align: center; position: relative; z-index: 2; }
+    .pk-hero img.emblem { width: 120px; margin: 0 auto 24px; filter: drop-shadow(0 0 24px var(--violet)); animation: spin 40s linear infinite; }
+    .pk-hero h1 { font-family: var(--font-display); font-weight: 900; font-size: clamp(30px, 6vw, 72px); color: #fff;
+      text-shadow: 0 0 24px var(--violet), 0 0 70px var(--magenta); letter-spacing: .04em; }
+    .pk-hero .tag { color: var(--cyan); letter-spacing: .4em; text-transform: uppercase; font-size: 12px; margin-top: 14px; }
+    .pk-actions { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; margin-top: 34px; }
+
+    .pk-bio { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(24px, 4vw, 50px); }
+    .pk-bio h3 { font-family: var(--font-display); font-weight: 500; font-size: 15px; letter-spacing: .14em;
+      color: var(--magenta); text-transform: uppercase; margin-bottom: 16px; }
+    .pk-bio p { color: #cfc7e6; margin-bottom: 14px; font-size: 15px; }
+
+    .facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 14px; margin-top: 50px; }
+    .fact { border: 1px solid var(--line); border-radius: 14px; padding: 18px; background: var(--panel); }
+    .fact b { display: block; font-family: var(--font-display); font-weight: 500; font-size: 13px; letter-spacing: .1em;
+      color: var(--cyan); text-transform: uppercase; margin-bottom: 6px; }
+    .fact span { color: var(--text); font-size: 14px; }
+
+    .gallery { display: grid; grid-template-columns: 2fr 1fr; gap: 18px; }
+    .gallery .g-item { border-radius: 14px; overflow: hidden; border: 1px solid var(--line); cursor: zoom-in;
+      box-shadow: 0 0 30px rgba(168,85,247,.25); }
+    .gallery img { width: 100%; height: 100%; object-fit: cover; transition: transform .5s, filter .4s; }
+    .gallery .g-item:hover img { transform: scale(1.04); filter: saturate(1.4); }
+    .g-col { display: grid; gap: 18px; }
+
+    #lightbox { position: fixed; inset: 0; z-index: 100; background: rgba(3,1,8,.94); display: none; place-items: center; padding: 4vw; }
+    #lightbox.open { display: grid; }
+    #lightbox img { max-height: 92vh; border: 1px solid var(--violet); border-radius: 10px;
+      box-shadow: 0 0 60px rgba(168,85,247,.6); }
+
+    .rider { border: 1px solid var(--line); border-radius: 16px; background: var(--panel); padding: clamp(22px, 4vw, 44px); }
+    .rider h3 { font-family: var(--font-display); font-weight: 500; letter-spacing: .1em; color: var(--cyan);
+      text-transform: uppercase; font-size: 14px; margin: 22px 0 12px; }
+    .rider h3:first-child { margin-top: 0; }
+    .rider ul { list-style: none; }
+    .rider li { padding: 7px 0 7px 26px; position: relative; color: #cfc7e6; font-size: 15px; border-bottom: 1px dashed rgba(168,85,247,.15); }
+    .rider li::before { content: "✦"; position: absolute; left: 0; color: var(--magenta); text-shadow: 0 0 8px var(--magenta); }
+
+    @media (max-width: 800px) {
+      .pk-bio { grid-template-columns: 1fr; }
+      .gallery { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <div class="noise" aria-hidden="true"></div>
+  <canvas id="petals" aria-hidden="true"></canvas>
+
+  <nav class="nav">
+    <a class="nav-logo" href="index.html">
+      <img src="assets/lotus-emblem-512.png" alt="">
+      <span>BL@CK<em>:</em>LOTUS</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html">← На сайт</a></li>
+      <li><a href="#bio">Био</a></li>
+      <li><a href="#photos">Фото</a></li>
+      <li><a href="#rider">Райдер</a></li>
+      <li><a href="#contact">Контакты</a></li>
+    </ul>
+  </nav>
+
+  <header class="pk-hero">
+    <img class="emblem" src="assets/lotus-emblem-512.png" alt="">
+    <h1>BL@CK<span style="color:var(--magenta)">:</span>LOTUS</h1>
+    <p class="tag">Electronic Press Kit · Techno / House</p>
+    <div class="pk-actions">
+      <!-- TODO: путь к PDF уже подключён; перегенерируй после правок био -->
+      <a class="btn btn-primary" href="assets/black-lotus-epk.pdf" download>Скачать PDF</a>
+      <a class="btn btn-ghost" href="#photos">Фото для печати</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="section" id="bio" style="padding-top: 20px;">
+      <div class="wrap">
+        <h2>Био</h2>
+        <div class="pk-bio">
+          <div>
+            <h3>RU — короткая</h3>
+            <p>BL@CK:LOTUS — диджей и продюсер, чей звук живёт на границе техно и хауса: от медитативного deep и organic house до жёсткого peak-time техно и кислотных линий.</p>
+            <p>Каждый сет строится как ритуал раскрытия — медленно, терпеливо, с гарантированным катарсисом. Имя — символ: лотос расцветает в самой тёмной воде, и музыка BL@CK:LOTUS расцветает в самый тёмный час клубной ночи.</p>
+          </div>
+          <div>
+            <h3>EN — short</h3>
+            <p>BL@CK:LOTUS is a DJ and producer whose sound lives on the seam between techno and house — from meditative deep and organic house to driving peak-time techno and acid lines.</p>
+            <p>Every set unfolds like a ritual: slow, patient, cathartic. The name is the manifesto — a lotus blooms in the darkest water, and this music blooms in the darkest hour of the night.</p>
+          </div>
+        </div>
+        <div class="facts">
+          <div class="fact"><b>Жанры</b><span>Techno · Deep / Melodic / Organic House · Progressive · Acid</span></div>
+          <div class="fact"><b>Форматы</b><span>Club · Warehouse · Rooftop · Festival · Stream / Podcast</span></div>
+          <div class="fact"><b>Сет</b><span>60–180 мин · CDJ-3000 + DJM (свой рекордбокс по запросу)</span></div>
+          <div class="fact"><b>База</b><span>Земля · готов к перелётам</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="photos">
+      <div class="wrap">
+        <h2>Фото</h2>
+        <p class="section-sub">Клик — увеличить. Для печати и анонсов, указывайте авторство или пишите «press photo».</p>
+        <div class="gallery">
+          <div class="g-item"><img src="assets/lotus-hero.jpg" alt="BL@CK:LOTUS — hero press photo"></div>
+          <div class="g-col">
+            <div class="g-item"><img src="assets/lotus-portrait.jpg" alt="BL@CK:LOTUS — портретное фото"></div>
+            <div class="g-item"><img src="assets/lotus-emblem-512.png" alt="Логотип BL@CK:LOTUS"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="rider">
+      <div class="wrap narrow">
+        <h2>Технический райдер</h2>
+        <div class="rider reveal shown">
+          <h3>Звук</h3>
+          <ul>
+            <li>2× CDJ-3000 (или 2× CDJ-2000NXS2) + 1× DJM-A9 / DJM-900NXS2</li>
+            <li>Альтернатива: 1× Pioneer OPUS-QUAD или Rane/Allen&amp;Heath — по согласованию</li>
+            <li>2 монитора, направленных на диджея, отдельный микс</li>
+            <li>Стол 120–150 см, кабельный канал, XLR-подводка к FOH</li>
+            <li>Бустер-мониторы/сабы на маленьких площадках — по запросу</li>
+          </ul>
+          <h3>Прочее</h3>
+          <ul>
+            <li>Доступ на площадку за 60 минут до сета</li>
+            <li>Стол/зона для записи подкаста — по запросу</li>
+            <li>Вода и полотенце за пультом — ритуал требует воды 🪷</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="contact">
+      <div class="wrap narrow">
+        <h2>Контакты</h2>
+        <div class="booking-grid">
+          <a class="booking-card" href="mailto:booking@blacklotus.dj">
+            <span class="b-ico">✉</span><span class="b-t">Booking</span><span class="b-d">booking@blacklotus.dj</span>
+          </a>
+          <a class="booking-card" href="mailto:press@blacklotus.dj">
+            <span class="b-ico">◎</span><span class="b-t">Press / Media</span><span class="b-d">press@blacklotus.dj</span>
+          </a>
+        </div>
+        <div class="socials">
+          <!-- TODO: вставь свои ссылки -->
+          <a href="#" target="_blank" rel="noopener">SoundCloud</a>
+          <a href="#" target="_blank" rel="noopener">Instagram</a>
+          <a href="#" target="_blank" rel="noopener">Beatport</a>
+          <a href="#" target="_blank" rel="noopener">Bandcamp</a>
+          <a href="#" target="_blank" rel="noopener">RA</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>BL@CK<span style="color:var(--magenta)">:</span>LOTUS — расцветает в темноте</p>
+    <p class="f-small">© 2025 · <a href="index.html">Главная</a></p>
+  </footer>
+
+  <div id="lightbox"><img src="" alt=""></div>
+
+  <script>
+    // lightbox
+    const lb = document.getElementById("lightbox");
+    const lbImg = lb.querySelector("img");
+    document.querySelectorAll(".gallery .g-item").forEach((it) => {
+      it.addEventListener("click", () => {
+        lbImg.src = it.querySelector("img").src;
+        lb.classList.add("open");
+      });
+    });
+    lb.addEventListener("click", () => lb.classList.remove("open"));
+    addEventListener("keydown", (e) => e.key === "Escape" && lb.classList.remove("open"));
+  </script>
+  <script src="js/main.js"></script>
+</body>
+</html>

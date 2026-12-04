@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BL@CK:LOTUS — Techno / House DJ</title>
+  <meta name="description" content="BL@CK:LOTUS — DJ и продюсер. Техно и хаус во всех их тёмных ипостасях. Press kit, миксы, даты и бронирование.">
+  <meta property="og:title" content="BL@CK:LOTUS — Techno / House DJ">
+  <meta property="og:description" content="Тёмная сторона цветения. Techno • Deep House • Melodic • Progressive.">
+  <meta property="og:image" content="assets/og-image.jpg">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@300;500;700;900&family=Manrope:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <div class="noise" aria-hidden="true"></div>
+  <canvas id="petals" aria-hidden="true"></canvas>
+  <div id="freeze-flash" aria-hidden="true"></div>
+
+  <nav class="nav">
+    <a class="nav-logo" href="#top">
+      <img src="assets/lotus-emblem-512.png" alt="">
+      <span>BL@CK<em>:</em>LOTUS</span>
+    </a>
+    <button class="nav-burger" id="burger" aria-label="Меню"><span></span><span></span><span></span></button>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="#about">О нём</a></li>
+      <li><a href="#sound">Звук</a></li>
+      <li><a href="#dates">Даты</a></li>
+      <li><a href="presskit.html" class="nav-cta">Press&nbsp;Kit</a></li>
+      <li><a href="#booking">Booking</a></li>
+    </ul>
+  </nav>
+
+  <header class="hero" id="top">
+    <div class="hero-scene" id="hero-scene">
+      <div class="hero-bg" data-depth="0.04"></div>
+      <div class="hero-halo" data-depth="0.09" aria-hidden="true"></div>
+      <div class="hero-emblem" data-depth="0.16">
+        <img src="assets/lotus-emblem-512.png" alt="Эмблема BL@CK:LOTUS — неоновый чёрный лотус">
+      </div>
+    </div>
+    <div class="hero-content">
+      <p class="hero-over glitch-text" data-text=" РАСКРЫТИЕ НАЧИНАЕТСЯ В ТЕМНОТЕ ">РАСКРЫТИЕ НАЧИНАЕТСЯ В ТЕМНОТЕ</p>
+      <h1 class="glitch" data-text="BL@CK:LOTUS">BL@CK<span class="colon">:</span>LOTUS</h1>
+      <p class="hero-sub">Techno&nbsp;·&nbsp;House&nbsp;·&nbsp;Melodic&nbsp;·&nbsp;Progressive&nbsp;·&nbsp;Acid</p>
+      <div class="hero-cta">
+        <a href="presskit.html" class="btn btn-primary">Press Kit</a>
+        <a href="#sound" class="btn btn-ghost">Послушать</a>
+      </div>
+    </div>
+    <div class="hero-controls">
+      <button id="freeze-btn" class="ctrl" title="Заморозить кадр">❄ FRZ</button>
+      <button id="ambient-btn" class="ctrl" title="Фоновый эмбиент">◉ AMB</button>
+    </div>
+    <a class="scroll-hint" href="#about" aria-label="Вниз">▾</a>
+  </header>
+
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <span>TECHNO&nbsp;✦&nbsp;DEEP&nbsp;HOUSE&nbsp;✦&nbsp;MELODIC&nbsp;✦&nbsp;PROGRESSIVE&nbsp;✦&nbsp;ACID&nbsp;✦&nbsp;DARK&nbsp;DISCO&nbsp;✦&nbsp;ORGANIC&nbsp;HOUSE&nbsp;✦&nbsp;</span>
+      <span>TECHNO&nbsp;✦&nbsp;DEEP&nbsp;HOUSE&nbsp;✦&nbsp;MELODIC&nbsp;✦&nbsp;PROGRESSIVE&nbsp;✦&nbsp;ACID&nbsp;✦&nbsp;DARK&nbsp;DISCO&nbsp;✦&nbsp;ORGANIC&nbsp;HOUSE&nbsp;✦&nbsp;</span>
+    </div>
+  </div>
+
+  <main>
+    <section class="section" id="about">
+      <div class="wrap split">
+        <div class="about-media reveal" data-tilt>
+          <div class="frame-neon">
+            <img src="assets/lotus-portrait.jpg" alt="BL@CK:LOTUS — чёрный лотус над зеркальной водой">
+          </div>
+          <div class="about-badge">EST.<br>2025</div>
+        </div>
+        <div class="about-text">
+          <h2 class="reveal">О нём</h2>
+          <p class="reveal">BL@CK:LOTUS — это не псевдоним, а состояние. Цветок, который распускается только ночью: в темноте клубов, на границе техно и хауса, там, где глубокий грув встречается с холодным неоном.</p>
+          <p class="reveal">За пультом — длинные гипнотические сеты: от медитативного deep и organic house к жёсткому, прямому техно. Каждый сет — ритуал: медленное раскрытие, терпение, катарсис.</p>
+          <blockquote class="reveal">«Лотос растёт из ила. Техно растёт из тишины. Смысл — в движении между ними.»</blockquote>
+          <ul class="tags reveal">
+            <li>Peak / Driving Techno</li><li>Deep &amp; Melodic House</li><li>Progressive</li><li>Acid</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="sound">
+      <div class="wrap">
+        <h2 class="reveal">Звук</h2>
+        <p class="section-sub reveal">Свежие миксы и релизы. Плейлисты обновляются каждый новолуние.</p>
+        <div class="cards">
+          <article class="mix-card reveal" data-tilt>
+            <div class="mix-art a1"><span class="mix-vinyl"></span></div>
+            <div class="mix-info">
+              <h3>Midnight Bloom</h3>
+              <p>Deep / Organic House · 120 bpm</p>
+              <!-- TODO: замени # на ссылку SoundCloud/YouTube микса -->
+              <a class="btn btn-ghost" href="#" target="_blank" rel="noopener">Слушать ↗</a>
+            </div>
+          </article>
+          <article class="mix-card reveal" data-tilt>
+            <div class="mix-art a2"><span class="mix-vinyl"></span></div>
+            <div class="mix-info">
+              <h3>Black Petals</h3>
+              <p>Peak Techno · 138 bpm</p>
+              <!-- TODO: замени # на ссылку микса -->
+              <a class="btn btn-ghost" href="#" target="_blank" rel="noopener">Слушать ↗</a>
+            </div>
+          </article>
+          <article class="mix-card reveal" data-tilt>
+            <div class="mix-art a3"><span class="mix-vinyl"></span></div>
+            <div class="mix-info">
+              <h3>Lotus Echo</h3>
+              <p>Progressive / Acid · 126 bpm</p>
+              <!-- TODO: замени # на ссылку микса -->
+              <a class="btn btn-ghost" href="#" target="_blank" rel="noopener">Слушать ↗</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="dates">
+      <div class="wrap">
+        <h2 class="reveal">Даты</h2>
+        <div class="dates reveal">
+          <div class="date-row"><span class="d-when">20__ — TBA</span><span class="d-where">Твой город</span><span class="d-what">Скоро</span></div>
+          <div class="date-row"><span class="d-when">20__ — TBA</span><span class="d-where">Underground, TBD</span><span class="d-what">Скоро</span></div>
+          <div class="date-row"><span class="d-when">20__ — TBA</span><span class="d-where">Rooftop / Warehouse</span><span class="d-what">Скоро</span></div>
+        </div>
+        <p class="section-note reveal">// хотите видеть BL@CK:LOTUS у себя — <a href="#booking">напишите</a></p>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="booking">
+      <div class="wrap narrow">
+        <h2 class="reveal">Booking</h2>
+        <p class="section-sub reveal">Промоутерам, фестивалям и лейблам — пресс-материалы и райдер в Press Kit.</p>
+        <div class="booking-grid">
+          <a class="booking-card reveal" href="mailto:booking@blacklotus.dj">
+            <span class="b-ico">✉</span><span class="b-t">Booking</span><span class="b-d">booking@blacklotus.dj</span>
+          </a>
+          <a class="booking-card reveal" href="presskit.html">
+            <span class="b-ico">✦</span><span class="b-t">Press Kit</span><span class="b-d">фото · био · райдер · PDF</span>
+          </a>
+        </div>
+        <div class="socials reveal">
+          <!-- TODO: вставь свои ссылки -->
+          <a href="#" target="_blank" rel="noopener">SoundCloud</a>
+          <a href="#" target="_blank" rel="noopener">Instagram</a>
+          <a href="#" target="_blank" rel="noopener">Beatport</a>
+          <a href="#" target="_blank" rel="noopener">Bandcamp</a>
+          <a href="#" target="_blank" rel="noopener">RA</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <img src="assets/lotus-emblem-512.png" alt="" class="f-emblem">
+    <p>BL@CK<span class="colon">:</span>LOTUS — расцветает в темноте</p>
+    <p class="f-small">© 2025 · сгенерировано ночью · <a href="presskit.html">Press Kit</a></p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
